@@ -213,107 +213,113 @@
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="progress" aria-hidden="true"></div>
 <header class="nav" id="top">
   <a href="#top" class="brand">Aprende <em>Teología</em></a>
-  <div class="nav-tools">
+  <div class="nav-end">
+    <nav class="links" id="site-nav" aria-label="Secciones">
+      <a href="#llamado">El llamado</a>
+      <a href="#formato">Cómo estudias</a>
+      <a href="#plan">El plan</a>
+      <a href="#paola">Paola</a>
+      <a href="#inscripcion" class="nav-cta">Inscríbete gratis</a>
+    </nav>
     <a class="nav-enroll" href="#inscripcion">Inscríbete gratis</a>
     <button class="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
       <span class="menu-icon" aria-hidden="true"></span>
     </button>
   </div>
-  <nav class="links" id="site-nav" aria-label="Secciones">
-    <a href="#plan">El plan</a>
-    <a href="#inscripcion">Inscripción</a>
-    <a href="#paola">Paola</a>
-    <a href="#predicas">Clases</a>
-    <a href="#visitanos">Visítanos</a>
-    <a href="#inscripcion" class="nav-cta">Inscríbete gratis</a>
-  </nav>
 </header>
 
 <main id="contenido">
   <section class="hero" aria-labelledby="hero-titulo">
-    <figure class="hero-photo">
+    <div class="hero-media">
       <img src="assets/img/hero.webp" alt="Biblia abierta en español, en el libro de Génesis" width="2000" height="1333" fetchpriority="high" decoding="async">
-    </figure>
+    </div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-light" aria-hidden="true"></div>
+    <div class="hero-grain" aria-hidden="true"></div>
     <div class="hero-copy">
       <p class="kicker">Escuela de Teología en Línea</p>
-      <h1 id="hero-titulo"><span>Aprende</span><em>Teología</em></h1>
+      <h1 id="hero-titulo">Equiparte<em>para el ministerio.</em></h1>
       <p class="lead">Propósito: equipar a cada estudiante para el ministerio de tiempo completo, con una base sólida en la Palabra, una doctrina clara, un carácter probado y las herramientas prácticas para servir en la iglesia local.</p>
       <div class="ctas">
-        <a href="#inscripcion" class="btn primary">Inscríbete gratis</a>
-        <a href="https://www.youtube.com/@aprendeteologia" class="btn ghost" target="_blank" rel="noopener">Ver clases en YouTube<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+        <a class="btn primary" href="#inscripcion">Inscríbete gratis</a>
+        <a class="btn ghost" href="https://www.youtube.com/@aprendeteologia" target="_blank" rel="noopener">Ver clases en YouTube<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
       </div>
-      <p class="verse">“Ten cuidado de ti mismo y de la doctrina; persiste en ello” <span>1 Timoteo 4:16</span></p>
-      <p class="by">Con la Pastora Paola Fraire · Hope City Church</p>
     </div>
-    <ul class="hero-facts">
-      <li>4 años recomendados, o a tu paso</li>
-      <li>24 cursos · 8 semestres</li>
-      <li>100% en línea · clases gratis</li>
-      <li>Diploma en Ministerio Cristiano</li>
-    </ul>
-  </section>
-
-  <section id="vision" class="section">
-    <div class="wrap vision-grid" data-reveal>
-      <div>
-        <p class="kicker">Visión</p>
-        <h2>Diploma en Ministerio Cristiano</h2>
-        <blockquote>“Ten cuidado de ti mismo y de la doctrina; persiste en ello”<cite>1 Timoteo 4:16</cite></blockquote>
-      </div>
-      <div>
-        <h3 class="sub">Al terminar los 4 años recomendados, o a tu paso, el egresado podrá:</h3>
-        <ol class="outcomes">
-          <li>Interpretar la Biblia con un método sano y aplicarla con fidelidad.</li>
-          <li>Explicar y defender las doctrinas centrales de la fe cristiana.</li>
-          <li>Conocer el contenido y el mensaje de cada sección de la Biblia.</li>
-          <li>Predicar y enseñar un mensaje bíblico claro.</li>
-          <li>Vivir con integridad ministerial y cuidar su vida devocional y su familia.</li>
-          <li>Pastorear, aconsejar, liderar y multiplicar discípulos e iglesias.</li>
-        </ol>
-      </div>
+    <div class="hero-foot">
+      <p class="hero-verse">“Ten cuidado de ti mismo y de la doctrina; persiste en ello” <span>1 Timoteo 4:16</span></p>
+      <a class="scroll-cue" href="#llamado">El llamado<i aria-hidden="true"></i></a>
     </div>
   </section>
 
-  <section id="formato" class="section">
-    <div class="wrap" data-reveal>
-      <div class="split">
-        <div>
-          <p class="kicker">Formato</p>
-          <h2>Cómo estudias</h2>
-          <p class="intro">Modalidad 100% en línea, a través de aprendeteologia.com y el canal de YouTube de Aprende Teología. Cada semestre lleva 3 cursos de 16 clases grabadas, uno de cada tipo:</p>
-        </div>
-        <figure class="photo-frame">
-          <img src="assets/img/formato.webp" alt="Persona estudiando en un escritorio junto a una ventana, con libros alrededor" width="1600" height="900" loading="lazy" decoding="async">
-        </figure>
-      </div>
-      <ul class="stats">
-        <li><strong>4</strong> años recomendados, o a tu paso</li>
-        <li><strong>8</strong> semestres</li>
-        <li><strong>24</strong> cursos</li>
-        <li><strong>100%</strong> en línea</li>
+  <section id="llamado" class="calling">
+    <div class="wrap">
+      <p class="kicker reveal">El llamado</p>
+      <h2 class="sr-only">Diploma en Ministerio Cristiano</h2>
+      <blockquote class="reveal">“Ten cuidado de ti mismo y de la doctrina; persiste en ello”<cite>1 Timoteo 4:16</cite></blockquote>
+      <p class="reveal">Al terminar los 4 años recomendados, o a tu paso, el egresado podrá:</p>
+      <ol class="outcomes">
+        <li class="reveal"><span>01</span> Interpretar la Biblia con un método sano y aplicarla con fidelidad.</li>
+        <li class="reveal"><span>02</span> Explicar y defender las doctrinas centrales de la fe cristiana.</li>
+        <li class="reveal"><span>03</span> Conocer el contenido y el mensaje de cada sección de la Biblia.</li>
+        <li class="reveal"><span>04</span> Predicar y enseñar un mensaje bíblico claro.</li>
+        <li class="reveal"><span>05</span> Vivir con integridad ministerial y cuidar su vida devocional y su familia.</li>
+        <li class="reveal"><span>06</span> Pastorear, aconsejar, liderar y multiplicar discípulos e iglesias.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="formato" class="measure on-dark">
+    <div class="wrap">
+      <p class="kicker">Cómo estudias</p>
+      <h2 class="reveal">A tu paso, con la Palabra abierta.</h2>
+      <p class="intro">Modalidad 100% en línea, a través de aprendeteologia.com y el canal de YouTube de Aprende Teología. Cada semestre lleva 3 cursos de 16 clases grabadas, uno de cada tipo:</p>
+      <ul class="counts">
+        <li><strong data-count="4">4</strong> años recomendados, o a tu paso</li>
+        <li><strong data-count="8">8</strong> semestres</li>
+        <li><strong data-count="24">24</strong> cursos</li>
+        <li><strong data-count="100">100</strong> % en línea</li>
       </ul>
-      <div class="tracks">
-        <article class="track-card palabra">
-          <h3>La Palabra</h3>
-          <p>Biblia y doctrina, enseñadas para que el alumno entienda y viva lo que cree.</p>
-        </article>
-        <article class="track-card ministerio">
-          <h3>El ministerio</h3>
-          <p>Las herramientas para servir: predicar, enseñar, discipular y liderar.</p>
-        </article>
-        <article class="track-card vida">
-          <h3>La vida</h3>
-          <p>Psicología aplicada y sentido común para el carácter, las emociones, la familia y el trato con las personas.</p>
-        </article>
+    </div>
+  </section>
+
+  <div class="track-stack" aria-label="Los tres tipos de curso">
+    <article class="track-panel palabra">
+      <div class="bg" aria-hidden="true"><img src="assets/img/ano-1.webp" alt="" width="1200" height="800"></div>
+      <div class="inner">
+        <p class="num">01</p>
+        <h3>La <em>Palabra</em></h3>
+        <p>Biblia y doctrina, enseñadas para que el alumno entienda y viva lo que cree.</p>
       </div>
-      <div class="notes">
-        <article class="note">
+    </article>
+    <article class="track-panel ministerio">
+      <div class="bg" aria-hidden="true"><img src="assets/img/ano-2.webp" alt="" width="1200" height="800" class="pos"></div>
+      <div class="inner">
+        <p class="num">02</p>
+        <h3>El <em>ministerio</em></h3>
+        <p>Las herramientas para servir: predicar, enseñar, discipular y liderar.</p>
+      </div>
+    </article>
+    <article class="track-panel vida">
+      <div class="bg" aria-hidden="true"><img src="assets/img/formato.webp" alt="" width="1600" height="900"></div>
+      <div class="inner">
+        <p class="num">03</p>
+        <h3>La <em>vida</em></h3>
+        <p>Psicología aplicada y sentido común para el carácter, las emociones, la familia y el trato con las personas.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="journey-intro" id="notas">
+    <div class="wrap">
+      <div class="notes-duo">
+        <article class="reveal">
           <h3>Para tu vida</h3>
           <p>Nada se queda en teoría: cada clase termina con un <em>Para tu vida</em>, un paso concreto que el alumno aplica esa misma semana.</p>
         </article>
-        <article class="note">
+        <article class="reveal">
           <h3>Proyectos</h3>
           <p>El proyecto final de cada curso es algo que usará en su vida o ministerio real (su declaración de fe, un sermón, su plan de finanzas). Proyectos en lugar de muchos exámenes. Las preguntas se responden en los comentarios de cada clase.</p>
         </article>
@@ -321,9 +327,9 @@
     </div>
   </section>
 
-  <section id="plan" class="section plan">
-    <div class="wrap">
-      <div data-reveal>
+  <section id="plan">
+    <div class="journey-intro" style="padding-top:2rem">
+      <div class="wrap">
         <p class="kicker">Plan de estudios</p>
         <h2>Mapa de cuatro años recomendados, o a tu paso</h2>
         <ul class="legend">
@@ -331,421 +337,221 @@
           <li class="ministerio">El ministerio</li>
           <li class="vida">La vida</li>
         </ul>
-        <p class="hint" id="map-hint">Elige un curso para ver su descripción y su Para tu vida. Con el teclado, las flechas recorren el mapa.</p>
+        <p class="hint">Elige un curso para leer su descripción y su Para tu vida. Con el teclado, las flechas recorren el mapa y Enter lo abre.</p>
       </div>
-
-      <div data-atlas>
-        <div class="map-stage" aria-hidden="true">
-          <img class="is-on" data-year="1" src="assets/img/ano-1.webp" alt="" width="1200" height="800">
-          <img data-year="2" class="pos-group" src="assets/img/ano-2.webp" alt="" width="1200" height="800" aria-hidden="true">
-          <img data-year="3" class="pos-books" src="assets/img/ano-3.webp" alt="" width="1200" height="492" aria-hidden="true">
-          <img data-year="4" src="assets/img/ano-4.webp" alt="" width="1400" height="933" aria-hidden="true">
-          <p class="map-caption">
-            <strong id="map-title">Año 1 Fundamentos</strong>
-            <span id="map-blurb">Aprender a leer la Biblia, conocer a Dios y formar el carácter.</span>
-          </p>
-        </div>
-
-        <div class="path">
-          <p class="path-label" id="path-label">Ocho semestres</p>
-          <div class="path-row" id="semester-path" role="group" aria-labelledby="path-label">
-            <span class="path-bar" aria-hidden="true"><span></span></span>
-            <button type="button" data-sem="1" aria-label="Semestre 1, en curso">1</button>
-            <button type="button" data-sem="2" aria-label="Semestre 2">2</button>
-            <button type="button" data-sem="3" aria-label="Semestre 3">3</button>
-            <button type="button" data-sem="4" aria-label="Semestre 4">4</button>
-            <button type="button" data-sem="5" aria-label="Semestre 5">5</button>
-            <button type="button" data-sem="6" aria-label="Semestre 6">6</button>
-            <button type="button" data-sem="7" aria-label="Semestre 7">7</button>
-            <button type="button" data-sem="8" aria-label="Semestre 8">8</button>
-          </div>
-        </div>
-
-        <nav class="year-jump" aria-label="Años del plan">
-          <a href="#ano-1">Año 1</a>
-          <a href="#ano-2">Año 2</a>
-          <a href="#ano-3">Año 3</a>
-          <a href="#ano-4">Año 4</a>
-        </nav>
-
-        <div class="atlas-body">
-        <div class="years">
-          <article class="year" id="ano-1" data-year="1">
+    </div>
+    <div class="journey">
+      <nav class="rail" aria-label="Años del plan">
+        <a href="#ano-1">Año 1</a>
+        <a href="#ano-2">Año 2</a>
+        <a href="#ano-3">Año 3</a>
+        <a href="#ano-4">Año 4</a>
+      </nav>
+      <div class="chapters">
+        <article class="chapter" id="ano-1">
+          <div class="wrap">
+            <p class="chapter-index" aria-hidden="true">01</p>
             <h3>Año 1 <em>Fundamentos</em></h3>
-            <p class="year-blurb">Aprender a leer la Biblia, conocer a Dios y formar el carácter.</p>
-            <div class="sem">
-              <h4>Semestre 1 <span class="now">En curso</span></h4>
-              <div class="course palabra" data-year="1" data-sem="1" data-track="palabra">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La Palabra</span><span class="cname">Hermenéutica</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Aprende a leer la Biblia por ti mismo</p>
-                  <p class="where">Año 1 · Semestre 1 <span class="now">En curso</span></p>
-                  <p>El Viaje Interpretativo para entender cualquier pasaje sin depender de lo que otros digan. Textos: Duvall y Hays; Lund y Luce.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Tu devocional diario deja de ser una lectura rápida y se vuelve un encuentro con Dios.</p>
-                </div>
-              </div>
-              <div class="course ministerio" data-year="1" data-sem="1" data-track="ministerio">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">El ministerio</span><span class="cname">Fundamentos para el Ministerio</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Conoce al Dios que sirves</p>
-                  <p class="where">Año 1 · Semestre 1 <span class="now">En curso</span></p>
-                  <p>Quién es Dios, la Trinidad, Cristo, el Espíritu Santo, ángeles y demonios. Textos: Paul E. Little.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Escribes tu propia Declaración de fe y sabes responder cuando te pregunten qué crees.</p>
-                </div>
-              </div>
-              <div class="course vida" data-year="1" data-sem="1" data-track="vida">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La vida</span><span class="cname">Ética Pastoral</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">El carácter del ministro</p>
-                  <p class="where">Año 1 · Semestre 1 <span class="now">En curso</span></p>
-                  <p>Integridad, vida devocional, familia, dinero y relaciones.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Redactas tu Código de Ética Ministerial Personal, las líneas que no vas a cruzar.</p>
-                </div>
-              </div>
+            <p class="chapter-blurb">Aprender a leer la Biblia, conocer a Dios y formar el carácter.</p>
+            <figure class="chapter-photo"><img src="assets/img/ano-1.webp" alt="Libros abiertos sobre una mesa de madera, con luz de sol" width="1200" height="800" loading="lazy" decoding="async"></figure>
+            <p class="sem-label">Semestre 1 <span class="now">En curso</span></p>
+            <div class="lesson palabra" data-year="1" data-sem="1">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La Palabra</span><span class="lesson-name">Hermenéutica</span><span class="lesson-tag">Aprende a leer la Biblia por ti mismo</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 1 · Semestre 1 <span class="now">En curso</span></p><p>El Viaje Interpretativo para entender cualquier pasaje sin depender de lo que otros digan. Textos: Duvall y Hays; Lund y Luce.</p><p class="ptv"><strong>Para tu vida:</strong> Tu devocional diario deja de ser una lectura rápida y se vuelve un encuentro con Dios.</p></div>
             </div>
-            <div class="sem">
-              <h4>Semestre 2</h4>
-              <div class="course palabra" data-year="1" data-sem="2" data-track="palabra">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La Palabra</span><span class="cname">Panorama del AT</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">La gran historia de Dios, parte 1</p>
-                  <p class="where">Año 1 · Semestre 2</p>
-                  <p>De Génesis a Malaquías contado como una sola historia que apunta a Cristo.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Ves tu propia historia dentro de la historia de Dios.</p>
-                </div>
-              </div>
-              <div class="course ministerio" data-year="1" data-sem="2" data-track="ministerio">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">El ministerio</span><span class="cname">Homilética I</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Tu primer mensaje</p>
-                  <p class="where">Año 1 · Semestre 2</p>
-                  <p>De una idea a un bosquejo claro, con ilustraciones y aplicación.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Grabas y subes tu primer mensaje corto.</p>
-                </div>
-              </div>
-              <div class="course vida" data-year="1" data-sem="2" data-track="vida">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La vida</span><span class="cname">Conocer a las personas</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Cómo piensa cada etapa de la vida</p>
-                  <p class="where">Año 1 · Semestre 2</p>
-                  <p>Qué necesitan niños, adolescentes, adultos y adultos mayores.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Entiendes mejor a tus hijos, a tus padres y a la gente que sirves.</p>
-                </div>
-              </div>
+            <div class="lesson ministerio">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">El ministerio</span><span class="lesson-name">Fundamentos para el Ministerio</span><span class="lesson-tag">Conoce al Dios que sirves</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 1 · Semestre 1 <span class="now">En curso</span></p><p>Quién es Dios, la Trinidad, Cristo, el Espíritu Santo, ángeles y demonios. Textos: Paul E. Little.</p><p class="ptv"><strong>Para tu vida:</strong> Escribes tu propia Declaración de fe y sabes responder cuando te pregunten qué crees.</p></div>
             </div>
-          </article>
+            <div class="lesson vida">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La vida</span><span class="lesson-name">Ética Pastoral</span><span class="lesson-tag">El carácter del ministro</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 1 · Semestre 1 <span class="now">En curso</span></p><p>Integridad, vida devocional, familia, dinero y relaciones.</p><p class="ptv"><strong>Para tu vida:</strong> Redactas tu Código de Ética Ministerial Personal, las líneas que no vas a cruzar.</p></div>
+            </div>
+            <p class="sem-label">Semestre 2</p>
+            <div class="lesson palabra">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La Palabra</span><span class="lesson-name">Panorama del AT</span><span class="lesson-tag">La gran historia de Dios, parte 1</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 1 · Semestre 2</p><p>De Génesis a Malaquías contado como una sola historia que apunta a Cristo.</p><p class="ptv"><strong>Para tu vida:</strong> Ves tu propia historia dentro de la historia de Dios.</p></div>
+            </div>
+            <div class="lesson ministerio">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">El ministerio</span><span class="lesson-name">Homilética I</span><span class="lesson-tag">Tu primer mensaje</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 1 · Semestre 2</p><p>De una idea a un bosquejo claro, con ilustraciones y aplicación.</p><p class="ptv"><strong>Para tu vida:</strong> Grabas y subes tu primer mensaje corto.</p></div>
+            </div>
+            <div class="lesson vida">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La vida</span><span class="lesson-name">Conocer a las personas</span><span class="lesson-tag">Cómo piensa cada etapa de la vida</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 1 · Semestre 2</p><p>Qué necesitan niños, adolescentes, adultos y adultos mayores.</p><p class="ptv"><strong>Para tu vida:</strong> Entiendes mejor a tus hijos, a tus padres y a la gente que sirves.</p></div>
+            </div>
+          </div>
+        </article>
 
-          <article class="year" id="ano-2" data-year="2">
+        <article class="chapter" id="ano-2">
+          <div class="wrap">
+            <p class="chapter-index" aria-hidden="true">02</p>
             <h3>Año 2 <em>La Palabra y la Iglesia</em></h3>
-            <p class="year-blurb">La gran historia de la Biblia, predicar y hacer discípulos.</p>
-            <div class="sem">
-              <h4>Semestre 3</h4>
-              <div class="course palabra" data-year="2" data-sem="3" data-track="palabra">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La Palabra</span><span class="cname">Panorama del NT</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">La gran historia de Dios, parte 2</p>
-                  <p class="where">Año 2 · Semestre 3</p>
-                  <p>De Mateo a Apocalipsis, el mensaje de cada libro en su contexto.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Sabes a qué libro acudir en cada situación que vives.</p>
-                </div>
-              </div>
-              <div class="course ministerio" data-year="2" data-sem="3" data-track="ministerio">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">El ministerio</span><span class="cname">Homilética II</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Predica el texto, no tu opinión</p>
-                  <p class="where">Año 2 · Semestre 3</p>
-                  <p>Predicación expositiva usando lo aprendido en Hermenéutica.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Preparas un mensaje que podrías predicar en tu iglesia este mes.</p>
-                </div>
-              </div>
-              <div class="course vida" data-year="2" data-sem="3" data-track="vida">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La vida</span><span class="cname">Inteligencia emocional</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Lidera tus emociones antes de liderar a otros</p>
-                  <p class="where">Año 2 · Semestre 3</p>
-                  <p>El enojo, la crítica, el rechazo, la ansiedad y la presión.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Aprendes a reaccionar con calma en casa, en el trabajo y en la iglesia.</p>
-                </div>
-              </div>
+            <p class="chapter-blurb">La gran historia de la Biblia, predicar y hacer discípulos.</p>
+            <figure class="chapter-photo pos-group"><img src="assets/img/ano-2.webp" alt="Grupo pequeño reunido en casa, con una Biblia abierta" width="1200" height="800" loading="lazy" decoding="async"></figure>
+            <p class="sem-label">Semestre 3</p>
+            <div class="lesson palabra">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La Palabra</span><span class="lesson-name">Panorama del NT</span><span class="lesson-tag">La gran historia de Dios, parte 2</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 2 · Semestre 3</p><p>De Mateo a Apocalipsis, el mensaje de cada libro en su contexto.</p><p class="ptv"><strong>Para tu vida:</strong> Sabes a qué libro acudir en cada situación que vives.</p></div>
             </div>
-            <div class="sem">
-              <h4>Semestre 4</h4>
-              <div class="course palabra" data-year="2" data-sem="4" data-track="palabra">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La Palabra</span><span class="cname">Doctrina Cristiana II</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">La salvación, la Iglesia y lo que viene</p>
-                  <p class="where">Año 2 · Semestre 4</p>
-                  <p>El ser humano, el pecado, la salvación, la Iglesia y los últimos tiempos.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Vives con seguridad de tu salvación y con esperanza del futuro.</p>
-                </div>
-              </div>
-              <div class="course ministerio" data-year="2" data-sem="4" data-track="ministerio">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">El ministerio</span><span class="cname">Evangelismo y Discipulado</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Haz discípulos que hagan discípulos</p>
-                  <p class="where">Año 2 · Semestre 4</p>
-                  <p>Cómo compartir el evangelio con naturalidad y acompañar a un nuevo creyente.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Empiezas a discipular a una persona real durante el curso.</p>
-                </div>
-              </div>
-              <div class="course vida" data-year="2" data-sem="4" data-track="vida">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La vida</span><span class="cname">Matrimonio y familia</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Tu primer ministerio es tu casa</p>
-                  <p class="where">Año 2 · Semestre 4</p>
-                  <p>El diseño de Dios para el matrimonio, la crianza y cómo proteger tu hogar del activismo.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Un plan sencillo para fortalecer tu familia.</p>
-                </div>
-              </div>
+            <div class="lesson ministerio">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">El ministerio</span><span class="lesson-name">Homilética II</span><span class="lesson-tag">Predica el texto, no tu opinión</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 2 · Semestre 3</p><p>Predicación expositiva usando lo aprendido en Hermenéutica.</p><p class="ptv"><strong>Para tu vida:</strong> Preparas un mensaje que podrías predicar en tu iglesia este mes.</p></div>
             </div>
-          </article>
+            <div class="lesson vida">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La vida</span><span class="lesson-name">Inteligencia emocional</span><span class="lesson-tag">Lidera tus emociones antes de liderar a otros</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 2 · Semestre 3</p><p>El enojo, la crítica, el rechazo, la ansiedad y la presión.</p><p class="ptv"><strong>Para tu vida:</strong> Aprendes a reaccionar con calma en casa, en el trabajo y en la iglesia.</p></div>
+            </div>
+            <p class="sem-label">Semestre 4</p>
+            <div class="lesson palabra">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La Palabra</span><span class="lesson-name">Doctrina Cristiana II</span><span class="lesson-tag">La salvación, la Iglesia y lo que viene</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 2 · Semestre 4</p><p>El ser humano, el pecado, la salvación, la Iglesia y los últimos tiempos.</p><p class="ptv"><strong>Para tu vida:</strong> Vives con seguridad de tu salvación y con esperanza del futuro.</p></div>
+            </div>
+            <div class="lesson ministerio">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">El ministerio</span><span class="lesson-name">Evangelismo y Discipulado</span><span class="lesson-tag">Haz discípulos que hagan discípulos</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 2 · Semestre 4</p><p>Cómo compartir el evangelio con naturalidad y acompañar a un nuevo creyente.</p><p class="ptv"><strong>Para tu vida:</strong> Empiezas a discipular a una persona real durante el curso.</p></div>
+            </div>
+            <div class="lesson vida">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La vida</span><span class="lesson-name">Matrimonio y familia</span><span class="lesson-tag">Tu primer ministerio es tu casa</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 2 · Semestre 4</p><p>El diseño de Dios para el matrimonio, la crianza y cómo proteger tu hogar del activismo.</p><p class="ptv"><strong>Para tu vida:</strong> Un plan sencillo para fortalecer tu familia.</p></div>
+            </div>
+          </div>
+        </article>
 
-          <article class="year" id="ano-3" data-year="3">
+        <article class="chapter" id="ano-3">
+          <div class="wrap">
+            <p class="chapter-index" aria-hidden="true">03</p>
             <h3>Año 3 <em>Profundidad</em></h3>
-            <p class="year-blurb">El Espíritu Santo, la historia de la iglesia y el cuidado de las personas.</p>
-            <div class="sem">
-              <h4>Semestre 5</h4>
-              <div class="course palabra" data-year="3" data-sem="5" data-track="palabra">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La Palabra</span><span class="cname">El Espíritu Santo</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Lleno, guiado y con dones</p>
-                  <p class="where">Año 3 · Semestre 5</p>
-                  <p>La persona y obra del Espíritu, el bautismo en el Espíritu y los dones en la iglesia.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Aprendes a depender de Él y a descubrir tus dones.</p>
-                </div>
-              </div>
-              <div class="course ministerio" data-year="3" data-sem="5" data-track="ministerio">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">El ministerio</span><span class="cname">Enseñar la Palabra</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Clases que transforman</p>
-                  <p class="where">Año 3 · Semestre 5</p>
-                  <p>Cómo planear y dar una clase para niños, jóvenes o adultos.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Das una clase real en tu iglesia o grupo.</p>
-                </div>
-              </div>
-              <div class="course vida" data-year="3" data-sem="5" data-track="vida">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La vida</span><span class="cname">Consejería Pastoral</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Cómo acompañar a alguien que sufre</p>
-                  <p class="where">Año 3 · Semestre 5</p>
-                  <p>Escuchar, crisis, duelo y cuándo referir a un profesional.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Sabes qué decir, y qué no, cuando alguien cercano está en dolor.</p>
-                </div>
-              </div>
+            <p class="chapter-blurb">El Espíritu Santo, la historia de la iglesia y el cuidado de las personas.</p>
+            <figure class="chapter-photo pos-books"><img src="assets/img/ano-3.webp" alt="Pila de libros sobre una mesa, con luz natural" width="1200" height="492" loading="lazy" decoding="async"></figure>
+            <p class="sem-label">Semestre 5</p>
+            <div class="lesson palabra">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La Palabra</span><span class="lesson-name">El Espíritu Santo</span><span class="lesson-tag">Lleno, guiado y con dones</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 3 · Semestre 5</p><p>La persona y obra del Espíritu, el bautismo en el Espíritu y los dones en la iglesia.</p><p class="ptv"><strong>Para tu vida:</strong> Aprendes a depender de Él y a descubrir tus dones.</p></div>
             </div>
-            <div class="sem">
-              <h4>Semestre 6</h4>
-              <div class="course palabra" data-year="3" data-sem="6" data-track="palabra">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La Palabra</span><span class="cname">Historia de la Iglesia</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Lo que 2,000 años nos enseñan</p>
-                  <p class="where">Año 3 · Semestre 6</p>
-                  <p>Los apóstoles, los mártires, la Reforma, los avivamientos y la iglesia en América Latina, contado con historias.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Aprendes de los aciertos y errores de quienes vinieron antes.</p>
-                </div>
-              </div>
-              <div class="course ministerio" data-year="3" data-sem="6" data-track="ministerio">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">El ministerio</span><span class="cname">Liderazgo</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Forma equipos y lleva una visión</p>
-                  <p class="where">Año 3 · Semestre 6</p>
-                  <p>Visión, equipos, voluntarios, reuniones y orden.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Lideras mejor tu ministerio, tu trabajo o tu negocio.</p>
-                </div>
-              </div>
-              <div class="course vida" data-year="3" data-sem="6" data-track="vida">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La vida</span><span class="cname">Conflictos y relaciones sanas</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Perdonar, poner límites y seguir adelante</p>
-                  <p class="where">Año 3 · Semestre 6</p>
-                  <p>Cómo resolver conflictos, perdonar de verdad y poner límites sanos.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Das un paso para sanar una relación difícil.</p>
-                </div>
-              </div>
+            <div class="lesson ministerio">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">El ministerio</span><span class="lesson-name">Enseñar la Palabra</span><span class="lesson-tag">Clases que transforman</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 3 · Semestre 5</p><p>Cómo planear y dar una clase para niños, jóvenes o adultos.</p><p class="ptv"><strong>Para tu vida:</strong> Das una clase real en tu iglesia o grupo.</p></div>
             </div>
-          </article>
+            <div class="lesson vida">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La vida</span><span class="lesson-name">Consejería Pastoral</span><span class="lesson-tag">Cómo acompañar a alguien que sufre</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 3 · Semestre 5</p><p>Escuchar, crisis, duelo y cuándo referir a un profesional.</p><p class="ptv"><strong>Para tu vida:</strong> Sabes qué decir, y qué no, cuando alguien cercano está en dolor.</p></div>
+            </div>
+            <p class="sem-label">Semestre 6</p>
+            <div class="lesson palabra">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La Palabra</span><span class="lesson-name">Historia de la Iglesia</span><span class="lesson-tag">Lo que 2,000 años nos enseñan</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 3 · Semestre 6</p><p>Los apóstoles, los mártires, la Reforma, los avivamientos y la iglesia en América Latina, contado con historias.</p><p class="ptv"><strong>Para tu vida:</strong> Aprendes de los aciertos y errores de quienes vinieron antes.</p></div>
+            </div>
+            <div class="lesson ministerio">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">El ministerio</span><span class="lesson-name">Liderazgo</span><span class="lesson-tag">Forma equipos y lleva una visión</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 3 · Semestre 6</p><p>Visión, equipos, voluntarios, reuniones y orden.</p><p class="ptv"><strong>Para tu vida:</strong> Lideras mejor tu ministerio, tu trabajo o tu negocio.</p></div>
+            </div>
+            <div class="lesson vida">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La vida</span><span class="lesson-name">Conflictos y relaciones sanas</span><span class="lesson-tag">Perdonar, poner límites y seguir adelante</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 3 · Semestre 6</p><p>Cómo resolver conflictos, perdonar de verdad y poner límites sanos.</p><p class="ptv"><strong>Para tu vida:</strong> Das un paso para sanar una relación difícil.</p></div>
+            </div>
+          </div>
+        </article>
 
-          <article class="year" id="ano-4" data-year="4">
+        <article class="chapter" id="ano-4">
+          <div class="wrap">
+            <p class="chapter-index" aria-hidden="true">04</p>
             <h3>Año 4 <em>Ministerio</em></h3>
-            <p class="year-blurb">Defender la fe, ir a las naciones y terminar bien.</p>
-            <div class="sem">
-              <h4>Semestre 7</h4>
-              <div class="course palabra" data-year="4" data-sem="7" data-track="palabra">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La Palabra</span><span class="cname">Apologética</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Respuestas para las preguntas difíciles</p>
-                  <p class="where">Año 4 · Semestre 7</p>
-                  <p>¿La Biblia es confiable?, ¿Jesús resucitó?, ¿por qué Dios permite el sufrimiento?</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Respondes con confianza a tus hijos, amigos y compañeros.</p>
-                </div>
-              </div>
-              <div class="course ministerio" data-year="4" data-sem="7" data-track="ministerio">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">El ministerio</span><span class="cname">Misiones y Plantación</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Lleva el evangelio más allá</p>
-                  <p class="where">Año 4 · Semestre 7</p>
-                  <p>La misión de Dios en la Biblia, misiones transculturales y cómo nace una iglesia.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Descubres tu lugar en la misión, cerca o lejos.</p>
-                </div>
-              </div>
-              <div class="course vida" data-year="4" data-sem="7" data-track="vida">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La vida</span><span class="cname">Finanzas personales</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Dinero, deudas y generosidad</p>
-                  <p class="where">Año 4 · Semestre 7</p>
-                  <p>Presupuesto, deudas, ahorro y dar.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Haces tu propio presupuesto y un plan para salir de deudas.</p>
-                </div>
-              </div>
+            <p class="chapter-blurb">Defender la fe, ir a las naciones y terminar bien.</p>
+            <figure class="chapter-photo"><img src="assets/img/ano-4.webp" alt="Interior de una iglesia vacía, con luz entrando por las ventanas" width="1400" height="933" loading="lazy" decoding="async"></figure>
+            <p class="sem-label">Semestre 7</p>
+            <div class="lesson palabra">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La Palabra</span><span class="lesson-name">Apologética</span><span class="lesson-tag">Respuestas para las preguntas difíciles</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 4 · Semestre 7</p><p>¿La Biblia es confiable?, ¿Jesús resucitó?, ¿por qué Dios permite el sufrimiento?</p><p class="ptv"><strong>Para tu vida:</strong> Respondes con confianza a tus hijos, amigos y compañeros.</p></div>
             </div>
-            <div class="sem">
-              <h4>Semestre 8</h4>
-              <div class="course palabra" data-year="4" data-sem="8" data-track="palabra">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La Palabra</span><span class="cname">Teología Bíblica</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Cómo toda la Biblia habla de Jesús</p>
-                  <p class="where">Año 4 · Semestre 8</p>
-                  <p>Une todo lo estudiado y muestra a Cristo de Génesis a Apocalipsis.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Ves a Jesús en cada página que lees.</p>
-                </div>
-              </div>
-              <div class="course ministerio" data-year="4" data-sem="8" data-track="ministerio">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">El ministerio</span><span class="cname">Proyecto Ministerial</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Tu mensaje y tu plan de ministerio</p>
-                  <p class="where">Año 4 · Semestre 8</p>
-                  <p>El alumno escribe su trabajo final y prepara su sermón de graduación.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Sales con un plan claro de lo que Dios te llamó a hacer.</p>
-                </div>
-              </div>
-              <div class="course vida" data-year="4" data-sem="8" data-track="vida">
-                <h3><button type="button" class="course-btn" aria-pressed="false" aria-controls="reader"><span class="track">La vida</span><span class="cname">Salud del ministro</span></button></h3>
-                <div class="course-source">
-                  <p class="ctag">Descansa, cuídate y termina bien</p>
-                  <p class="where">Año 4 · Semestre 8</p>
-                  <p>Cómo prevenir el agotamiento, cuidar el cuerpo y el alma, y perseverar.</p>
-                  <p class="ptv"><strong>Para tu vida:</strong> Armas tu ritmo semanal de descanso y tu plan para terminar bien.</p>
-                </div>
-              </div>
+            <div class="lesson ministerio">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">El ministerio</span><span class="lesson-name">Misiones y Plantación</span><span class="lesson-tag">Lleva el evangelio más allá</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 4 · Semestre 7</p><p>La misión de Dios en la Biblia, misiones transculturales y cómo nace una iglesia.</p><p class="ptv"><strong>Para tu vida:</strong> Descubres tu lugar en la misión, cerca o lejos.</p></div>
             </div>
-          </article>
-        </div>
-        <div id="reader-slot">
-          <div id="reader" class="reader" role="region" tabindex="-1" aria-label="Curso seleccionado"></div>
-        </div>
-        </div>
-      </div>
-
-      <div class="plan-close">
-        <p>Diploma en Ministerio Cristiano</p>
-        <a href="#inscripcion" class="btn primary">Inscríbete gratis</a>
-        <a href="#beca" class="quiet-link">BECA a un estudiante · $500 MXN al mes</a>
+            <div class="lesson vida">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La vida</span><span class="lesson-name">Finanzas personales</span><span class="lesson-tag">Dinero, deudas y generosidad</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 4 · Semestre 7</p><p>Presupuesto, deudas, ahorro y dar.</p><p class="ptv"><strong>Para tu vida:</strong> Haces tu propio presupuesto y un plan para salir de deudas.</p></div>
+            </div>
+            <p class="sem-label">Semestre 8</p>
+            <div class="lesson palabra">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La Palabra</span><span class="lesson-name">Teología Bíblica</span><span class="lesson-tag">Cómo toda la Biblia habla de Jesús</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 4 · Semestre 8</p><p>Une todo lo estudiado y muestra a Cristo de Génesis a Apocalipsis.</p><p class="ptv"><strong>Para tu vida:</strong> Ves a Jesús en cada página que lees.</p></div>
+            </div>
+            <div class="lesson ministerio">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">El ministerio</span><span class="lesson-name">Proyecto Ministerial</span><span class="lesson-tag">Tu mensaje y tu plan de ministerio</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 4 · Semestre 8</p><p>El alumno escribe su trabajo final y prepara su sermón de graduación.</p><p class="ptv"><strong>Para tu vida:</strong> Sales con un plan claro de lo que Dios te llamó a hacer.</p></div>
+            </div>
+            <div class="lesson vida">
+              <h4><button type="button" class="lesson-btn"><span class="lesson-track">La vida</span><span class="lesson-name">Salud del ministro</span><span class="lesson-tag">Descansa, cuídate y termina bien</span><span class="lesson-go" aria-hidden="true"></span></button></h4>
+              <div class="lesson-more"><p class="where">Año 4 · Semestre 8</p><p>Cómo prevenir el agotamiento, cuidar el cuerpo y el alma, y perseverar.</p><p class="ptv"><strong>Para tu vida:</strong> Armas tu ritmo semanal de descanso y tu plan para terminar bien.</p></div>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <section id="requisitos" class="section">
-    <div class="wrap" data-reveal>
+  <section id="requisitos" class="grad">
+    <div class="wrap">
       <p class="kicker">Graduación</p>
       <h2>Requisitos de graduación</h2>
-      <ol class="outcomes">
+      <div class="certificate">
+        <p class="kicker">Título</p>
+        <h3>Diploma en Ministerio Cristiano</h3>
+        <p>por Aprende Teología, Escuela de Teología en Línea</p>
+      </div>
+      <ol class="reqs">
         <li>Aprobar los 24 cursos, cada uno con su proyecto final.</li>
         <li>Práctica ministerial supervisada desde el año 2: servir en un área de su iglesia local y entregar un reporte por semestre, firmado por su pastor.</li>
         <li>Trabajo final escrito en el curso Proyecto Ministerial: un ensayo teológico de 10 a 15 páginas sobre un tema bíblico aplicado al ministerio.</li>
         <li>Sermón de graduación grabado en video, o predicado en su iglesia local con la grabación como evidencia.</li>
         <li>Carácter y conducta: evaluación de testimonio y fidelidad a lo largo del plan (4 años recomendados, o a tu paso).</li>
       </ol>
-      <div class="diploma">
-        <small>Título</small>
-        <strong>Diploma en Ministerio Cristiano</strong>
-        <span>por Aprende Teología, Escuela de Teología en Línea</span>
-      </div>
     </div>
   </section>
 
-  <section id="inscripcion" class="section">
-    <div class="wrap" data-reveal>
-      <p class="kicker">Inscripción</p>
-      <h2>Elige cómo estudiar</h2>
-      <div class="enroll">
-        <article class="enroll-free">
-          <p class="kicker">Gratis</p>
-          <h3>Las clases, para todos</h3>
-          <p class="amount">$0</p>
-          <p>Las clases en YouTube son gratis para todos.</p>
-          <div class="ctas">
-            <a href="mailto:contacto@aprendeteologia.com?subject=Quiero%20inscribirme" class="btn primary">Inscríbete gratis</a>
-            <a href="https://www.youtube.com/@aprendeteologia" class="btn ghost" target="_blank" rel="noopener">Ver clases en YouTube<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
-          </div>
-        </article>
-        <article class="enroll-paid">
-          <p class="kicker">Inscrito</p>
-          <h3>Con acompañamiento</h3>
-          <p class="amount">$750 <small>MXN por curso</small></p>
-          <ul>
-            <li>Seguimiento</li>
-            <li>Clases presenciales / por Zoom</li>
-            <li>Tareas y proyectos revisados por Paola Fraire</li>
-            <li>Acceso directo a Paola Fraire</li>
-            <li>Requiere inscripción</li>
-          </ul>
-          <a href="mailto:contacto@aprendeteologia.com?subject=Quiero%20inscribirme" class="btn primary">Inscríbete</a>
-        </article>
-      </div>
-      <article class="leaders">
-        <p class="kicker">Beca completa</p>
-        <h3>Pastores y líderes de ministerio</h3>
-        <p>El instituto es gratis para pastores y líderes de algún ministerio.</p>
-        <a href="mailto:contacto@aprendeteologia.com?subject=Inscripci%C3%B3n%20pastores%20y%20l%C3%ADderes" class="btn primary">Inscríbete</a>
-      </article>
-      <article class="sponsor" id="beca">
-        <p class="kicker">Beca a un estudiante</p>
-        <p class="sponsor-line">Ayuda a que un estudiante se prepare para el ministerio.</p>
-        <a href="mailto:contacto@aprendeteologia.com?subject=Beca%20a%20un%20estudiante" class="btn primary">BECA a un estudiante · $500 MXN al mes</a>
-      </article>
-    </div>
-  </section>
-
-  <section id="paola" class="section night">
-    <div class="wrap about-grid" data-reveal>
+  <section id="paola" class="feature on-dark">
+    <div class="wrap feature-grid">
       <figure class="portrait">
-        <img src="assets/img/paola.webp" width="640" height="640" loading="lazy" decoding="async" alt="Pastora Paola Fraire sonriendo, con blusa blanca y chaleco negro de rayas, frente a un librero">
+        <img src="assets/img/paola.webp" width="640" height="640" alt="Pastora Paola Fraire sonriendo, con blusa blanca y chaleco negro de rayas, frente a un librero" loading="lazy" decoding="async">
       </figure>
-      <div class="about-copy">
-        <p class="kicker">Acerca de</p>
+      <div>
+        <p class="kicker">Tu maestra</p>
         <h2>Paola Fraire</h2>
+        <blockquote class="pull">Que cada persona aprenda a leerla, entenderla y vivirla por sí misma.</blockquote>
         <ul class="creds">
           <li>Southwestern Assemblies of God University</li>
           <li>Instituto Bíblico Esmirna</li>
           <li>Hope City, Monterrey</li>
-          <li>Autora de <em>Una mujer en quien Dios puede confiar</em></li>
         </ul>
-        <p>Paola Fraire es autora, conferencista y maestra de la Biblia. Tiene un profundo amor por la Palabra de Dios y una pasión: que cada persona aprenda a leerla, entenderla y vivirla por sí misma.</p>
-        <p>Estudió teología en Southwestern Assemblies of God University, en Texas, y en el Instituto Bíblico Esmirna. Esa formación bíblica y pastoral es la base de su ministerio de enseñanza.</p>
-        <p>Hoy dirige la Escuela de Teología en Línea, un instituto bíblico de cuatro años con su canal Aprende Teología. Sus clases están pensadas para quienes apenas comienzan a estudiar las Escrituras. Explica con sencillez y profundidad cómo interpretar la Biblia con fidelidad y cómo vivir el llamado con integridad.</p>
-        <p>Paola es autora de <em>Una mujer en quien Dios puede confiar</em> (<em>A Woman God Can Trust</em>). Además, predica en conferencias de mujeres y en la iglesia Hope City, en Monterrey. Su mensaje es revelador, confrontante y lleno de esperanza: lleva a cada persona a una fe más madura y a una relación auténtica con Dios.</p>
-        <p>Vive en Monterrey, Nuevo León, con su esposo y sus seis hijos.</p>
+        <div class="bio">
+          <p>Paola Fraire es autora, conferencista y maestra de la Biblia. Tiene un profundo amor por la Palabra de Dios y una pasión: que cada persona aprenda a leerla, entenderla y vivirla por sí misma.</p>
+          <p>Estudió teología en Southwestern Assemblies of God University, en Texas, y en el Instituto Bíblico Esmirna. Esa formación bíblica y pastoral es la base de su ministerio de enseñanza.</p>
+          <p>Hoy dirige la Escuela de Teología en Línea, un instituto bíblico de cuatro años con su canal Aprende Teología. Sus clases están pensadas para quienes apenas comienzan a estudiar las Escrituras. Explica con sencillez y profundidad cómo interpretar la Biblia con fidelidad y cómo vivir el llamado con integridad.</p>
+          <p>Paola es autora de <em>Una mujer en quien Dios puede confiar</em> (<em>A Woman God Can Trust</em>). Además, predica en conferencias de mujeres y en la iglesia Hope City, en Monterrey. Su mensaje es revelador, confrontante y lleno de esperanza: lleva a cada persona a una fe más madura y a una relación auténtica con Dios.</p>
+          <p>Vive en Monterrey, Nuevo León, con su esposo y sus seis hijos.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="predicas" class="section">
-    <div class="wrap" data-reveal>
+  <section id="predicas" class="media-block">
+    <div class="wrap">
       <p class="kicker">Prédicas</p>
       <h2>Mensajes de la Pastora Paola</h2>
-      <p class="intro">La primera clase del semestre en curso, Hermenéutica, ya está en el canal.</p>
-      <div class="videos">
+      <p>La primera clase del semestre en curso, Hermenéutica, ya está en el canal.</p>
+      <div class="frame">
         <iframe src="https://www.youtube-nocookie.com/embed/kuRaVdU2LW0" title="Hermenéutica · Clase 1 · Parte 1 ¿Qué es la hermenéutica y por qué la necesitamos" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
       <p class="video-caption">Hermenéutica · Clase 1 · Parte 1</p>
-      <div class="ctas" style="margin-top:1.1rem">
-        <a href="https://www.youtube.com/@aprendeteologia" class="btn ghost" target="_blank" rel="noopener">Ver clases en YouTube<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+      <div class="ctas" style="margin-top:1rem">
+        <a class="btn ink" href="https://www.youtube.com/@aprendeteologia" target="_blank" rel="noopener">Ver clases en YouTube<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
       </div>
     </div>
   </section>
 
-  <section id="libro" class="section">
-    <div class="wrap book-grid" data-reveal>
+  <section id="libro" class="book">
+    <div class="wrap book-grid">
       <div class="cover" aria-hidden="true">
         <small>Paola Fraire</small>
         <strong>Una mujer en quien Dios puede confiar</strong>
@@ -755,13 +561,59 @@
         <p class="kicker">El libro</p>
         <h2>Una mujer en quien Dios puede confiar</h2>
         <p>Por la Pastora Paola Fraire. En inglés, <em>A Woman God Can Trust</em>.</p>
-        <a href="https://www.amazon.com.mx/dp/B0HHDJHWP6" target="_blank" rel="noopener" class="btn primary">Comprar en Amazon<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+        <a class="btn ink" href="https://www.amazon.com.mx/dp/B0HHDJHWP6" target="_blank" rel="noopener">Comprar en Amazon<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
       </div>
     </div>
   </section>
 
-  <section id="visitanos" class="section">
-    <div class="wrap visit-grid" data-reveal>
+  <section id="inscripcion" class="enroll-hero on-dark">
+    <div class="wrap enroll-grid">
+      <div>
+        <p class="kicker">Inscripción</p>
+        <p class="giant">$0</p>
+        <h2>Las clases en YouTube son gratis para todos.</h2>
+        <p class="sub">Escribe y empieza. El plan es de cuatro años recomendados, o a tu paso.</p>
+        <div class="ctas">
+          <a class="btn primary" href="mailto:contacto@aprendeteologia.com?subject=Quiero%20inscribirme">Inscríbete gratis</a>
+          <a class="btn ghost" href="https://www.youtube.com/@aprendeteologia" target="_blank" rel="noopener">Ver clases en YouTube<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+        </div>
+      </div>
+      <p class="enroll-verse">“Ten cuidado de ti mismo y de la doctrina; persiste en ello” <span>1 Timoteo 4:16</span></p>
+    </div>
+  </section>
+
+  <section id="beca" class="beca-band">
+    <div class="wrap">
+      <p class="kicker">Beca a un estudiante</p>
+      <p class="giant">$500</p>
+      <p class="unit">MXN al mes</p>
+      <p class="sponsor-line">Ayuda a que un estudiante se prepare para el ministerio.</p>
+      <a class="btn ink" href="mailto:contacto@aprendeteologia.com?subject=Beca%20a%20un%20estudiante">BECA a un estudiante · $500 MXN al mes</a>
+      <div class="quiet-paths">
+        <article class="quiet-card">
+          <p class="kicker">Inscrito</p>
+          <h3>$750 <small style="font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:0">MXN por curso</small></h3>
+          <ul>
+            <li>Seguimiento</li>
+            <li>Clases presenciales / por Zoom</li>
+            <li>Tareas y proyectos revisados por Paola Fraire</li>
+            <li>Acceso directo a Paola Fraire</li>
+            <li>Requiere inscripción</li>
+          </ul>
+          <a class="btn ink" href="mailto:contacto@aprendeteologia.com?subject=Quiero%20inscribirme">Inscríbete</a>
+        </article>
+        <article class="quiet-card">
+          <p class="kicker">Beca completa</p>
+          <h3>Pastores y líderes de ministerio</h3>
+          <p>El instituto es gratis para pastores y líderes de algún ministerio.</p>
+          <a class="btn ink" href="mailto:contacto@aprendeteologia.com?subject=Inscripci%C3%B3n%20pastores%20y%20l%C3%ADderes">Inscríbete</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="visitanos" class="visit">
+    <div class="wrap visit-grid">
       <figure class="visit-photo">
         <img src="assets/img/visita.webp" alt="Bancas de madera en una iglesia vacía, iluminadas por una ventana" width="880" height="1100" loading="lazy" decoding="async">
       </figure>
@@ -769,68 +621,38 @@
         <p class="kicker">Visítanos</p>
         <h2>Hope City Church</h2>
         <p class="when">Domingos · 12:00 pm y 3:00 pm</p>
-        <p class="where-line">Av. Abraham Lincoln 1872, Valle de Lincoln, García, N.L.</p>
-        <a href="https://hopecity.mx" target="_blank" rel="noopener" class="btn ghost">Conoce Hope City<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+        <p>Av. Abraham Lincoln 1872, Valle de Lincoln, García, N.L.</p>
+        <a class="btn ink" href="https://hopecity.mx" target="_blank" rel="noopener">Conoce Hope City<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
       </div>
     </div>
   </section>
 
-  <section id="faq" class="section">
-    <div class="wrap" data-reveal>
+  <section id="faq" class="faq">
+    <div class="wrap">
       <p class="kicker">Preguntas</p>
       <h2>Antes de escribir</h2>
       <div class="faq-list">
-        <details class="faq-item">
-          <summary>¿Cuánto cuesta estudiar?</summary>
-          <p>Las clases en YouTube son gratis para todos. Quien se inscribe paga $750 MXN por curso: incluye seguimiento, clases presenciales o por Zoom, tareas y proyectos revisados por Paola Fraire y acceso directo a ella. El instituto es gratis para pastores y líderes de algún ministerio.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Cuánto dura el plan?</summary>
-          <p>Son 4 años recomendados, o a tu paso: 8 semestres y 24 cursos. Cada semestre lleva 3 cursos de 16 clases grabadas, uno de cada tipo: La Palabra, El ministerio y La vida.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Cómo me inscribo?</summary>
-          <p>Escribe a <a href="mailto:contacto@aprendeteologia.com?subject=Quiero%20inscribirme">contacto@aprendeteologia.com</a>. Las clases también están en el canal de YouTube de Aprende Teología.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Qué recibo al graduarme?</summary>
-          <p>El Diploma en Ministerio Cristiano, por Aprende Teología, Escuela de Teología en Línea. Hay que aprobar los 24 cursos, cada uno con su proyecto final; hacer la práctica ministerial supervisada desde el año 2; entregar el trabajo final del curso Proyecto Ministerial; grabar o predicar el sermón de graduación; y sostener el carácter y la conducta a lo largo del plan.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Tengo que estar en Monterrey?</summary>
-          <p>La modalidad es 100% en línea, por aprendeteologia.com y YouTube. Si quieres congregarte, Hope City Church se reúne los domingos a las 12:00 pm y a las 3:00 pm, en Av. Abraham Lincoln 1872, Valle de Lincoln, García, N.L.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Quién enseña?</summary>
-          <p>Paola Fraire, autora, conferencista y maestra de la Biblia. Dirige esta escuela y predica en Hope City, en Monterrey.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Qué es la beca a un estudiante?</summary>
-          <p>Una ayuda de $500 MXN al mes para que un estudiante se prepare para el ministerio. Se pide por contacto@aprendeteologia.com.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <section class="section end-cta night" aria-labelledby="cierre-titulo">
-    <div class="wrap end-grid">
-      <figure class="end-photo">
-        <img src="assets/img/cierre.webp" alt="Persona tomando notas frente a una computadora portátil" width="880" height="1100" loading="lazy" decoding="async">
-      </figure>
-      <div>
-        <p class="kicker">Empieza</p>
-        <h2 id="cierre-titulo">Elige cómo estudiar</h2>
-        <p>Las clases en YouTube son gratis para todos.</p>
-        <p class="price-line">Si te inscribes, son <strong>$750 MXN</strong> por curso. Pastores y líderes de ministerio estudian sin costo.</p>
-        <div class="ctas">
-          <a href="mailto:contacto@aprendeteologia.com?subject=Quiero%20inscribirme" class="btn primary">Inscríbete</a>
-          <a href="https://www.youtube.com/@aprendeteologia" target="_blank" rel="noopener" class="btn ghost">Ver clases en YouTube<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
-        </div>
-        <p class="end-beca"><a href="#beca" class="quiet-link">BECA a un estudiante · $500 MXN al mes</a></p>
+        <details class="faq-item"><summary>¿Cuánto cuesta estudiar?</summary><p>Las clases en YouTube son gratis para todos. Quien se inscribe paga $750 MXN por curso: incluye seguimiento, clases presenciales o por Zoom, tareas y proyectos revisados por Paola Fraire y acceso directo a ella. El instituto es gratis para pastores y líderes de algún ministerio.</p></details>
+        <details class="faq-item"><summary>¿Cuánto dura el plan?</summary><p>Son 4 años recomendados, o a tu paso: 8 semestres y 24 cursos. Cada semestre lleva 3 cursos de 16 clases grabadas, uno de cada tipo: La Palabra, El ministerio y La vida.</p></details>
+        <details class="faq-item"><summary>¿Cómo me inscribo?</summary><p>Escribe a <a href="mailto:contacto@aprendeteologia.com?subject=Quiero%20inscribirme">contacto@aprendeteologia.com</a>. Las clases también están en el canal de YouTube de Aprende Teología.</p></details>
+        <details class="faq-item"><summary>¿Qué recibo al graduarme?</summary><p>El Diploma en Ministerio Cristiano, por Aprende Teología, Escuela de Teología en Línea. Hay que aprobar los 24 cursos, cada uno con su proyecto final; hacer la práctica ministerial supervisada desde el año 2; entregar el trabajo final del curso Proyecto Ministerial; grabar o predicar el sermón de graduación; y sostener el carácter y la conducta a lo largo del plan.</p></details>
+        <details class="faq-item"><summary>¿Tengo que estar en Monterrey?</summary><p>La modalidad es 100% en línea, por aprendeteologia.com y YouTube. Si quieres congregarte, Hope City Church se reúne los domingos a las 12:00 pm y a las 3:00 pm, en Av. Abraham Lincoln 1872, Valle de Lincoln, García, N.L.</p></details>
+        <details class="faq-item"><summary>¿Quién enseña?</summary><p>Paola Fraire, autora, conferencista y maestra de la Biblia. Dirige esta escuela y predica en Hope City, en Monterrey.</p></details>
+        <details class="faq-item"><summary>¿Qué es la beca a un estudiante?</summary><p>Una ayuda de $500 MXN al mes para que un estudiante se prepare para el ministerio. Se pide por contacto@aprendeteologia.com.</p></details>
       </div>
     </div>
   </section>
 </main>
+
+<dialog id="course-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-top">
+    <p class="track"></p>
+    <button type="button" class="dialog-close">Cerrar</button>
+  </div>
+  <h3 id="dialog-title"></h3>
+  <p class="ctag"></p>
+  <div id="dialog-body"></div>
+</dialog>
 
 <footer class="footer">
   <div class="wrap">
@@ -838,20 +660,22 @@
     <p>Una escuela de Hope City Church · <a href="https://hopecity.mx" target="_blank" rel="noopener">hopecity.mx<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
     <p><a href="mailto:contacto@aprendeteologia.com">contacto@aprendeteologia.com</a> · <a href="https://www.youtube.com/@aprendeteologia" target="_blank" rel="noopener">YouTube<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
     <nav class="footer-nav" aria-label="Pie de página">
-      <a href="#vision">Visión</a>
+      <a href="#llamado">El llamado</a>
       <a href="#formato">Formato</a>
       <a href="#plan">Plan</a>
       <a href="#requisitos">Graduación</a>
-      <a href="#inscripcion">Inscripción</a>
       <a href="#paola">Paola</a>
       <a href="#predicas">Clases</a>
       <a href="#libro">Libro</a>
+      <a href="#inscripcion">Inscripción</a>
       <a href="#visitanos">Visítanos</a>
       <a href="#faq">Preguntas</a>
     </nav>
     <p>© <span id="y">2026</span> Aprende Teología</p>
   </div>
 </footer>
-<script src="main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="main.js" defer></script>
 </body>
 </html>

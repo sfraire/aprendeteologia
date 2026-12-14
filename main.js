@@ -1,22 +1,26 @@
 (function () {
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var yearNode = document.getElementById("y");
   if (yearNode) yearNode.textContent = String(new Date().getFullYear());
 
-  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var header = document.querySelector(".nav");
-  var btn = document.querySelector(".menu-btn");
-  var nav = document.getElementById("site-nav");
-  var main = document.getElementById("contenido");
-  var footer = document.querySelector(".footer");
-
+  var progress = document.querySelector(".progress");
   function onScroll() {
-    if (!header) return;
-    header.classList.toggle("is-scrolled", window.scrollY > 8);
+    if (header) header.classList.toggle("is-solid", window.scrollY > 24);
+    if (progress) {
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      var p = max > 0 ? window.scrollY / max : 0;
+      progress.style.setProperty("--p", String(p));
+    }
   }
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 
-  var desktop = window.matchMedia("(min-width: 1100px)");
+  var btn = document.querySelector(".menu-btn");
+  var nav = document.getElementById("site-nav");
+  var main = document.getElementById("contenido");
+  var footer = document.querySelector(".footer");
+  var desktop = window.matchMedia("(min-width: 1000px)");
 
   function setOpen(open) {
     if (!btn || !nav) return;
@@ -27,7 +31,6 @@
     if (main) main.inert = open && !desktop.matches;
     if (footer) footer.inert = open && !desktop.matches;
   }
-
   if (btn && nav) {
     btn.addEventListener("click", function () {
       var open = !nav.classList.contains("open");
@@ -57,184 +60,136 @@
         first.focus();
       }
     });
-    document.addEventListener("click", function (event) {
-      if (!nav.classList.contains("open")) return;
-      if (nav.contains(event.target) || btn.contains(event.target)) return;
-      setOpen(false);
-    });
     desktop.addEventListener("change", function () { setOpen(false); });
   }
 
-  var reveal = document.querySelectorAll("[data-reveal]");
-  if (reduce || !("IntersectionObserver" in window)) {
-    reveal.forEach(function (el) { el.classList.add("is-in"); });
-  } else {
-    var io = new IntersectionObserver(function (entries) {
+  var hero = document.querySelector(".hero");
+  if (hero && !reduce && window.matchMedia("(hover: hover)").matches) {
+    hero.addEventListener("pointermove", function (event) {
+      var rect = hero.getBoundingClientRect();
+      var x = ((event.clientX - rect.left) / rect.width) * 100;
+      var y = ((event.clientY - rect.top) / rect.height) * 100;
+      hero.style.setProperty("--mx", x.toFixed(1) + "%");
+      hero.style.setProperty("--my", y.toFixed(1) + "%");
+    });
+  }
+
+  var dialog = document.getElementById("course-dialog");
+  var lessons = Array.prototype.slice.call(document.querySelectorAll(".lesson"));
+  var lastFocus = null;
+
+  function fillDialog(lesson) {
+    var button = lesson.querySelector(".lesson-btn");
+    var more = lesson.querySelector(".lesson-more");
+    dialog.className = lesson.className.replace("lesson", "").trim();
+    dialog.querySelector(".track").textContent = button.querySelector(".lesson-track").textContent;
+    dialog.querySelector("h3").textContent = button.querySelector(".lesson-name").textContent;
+    dialog.querySelector(".ctag").textContent = button.querySelector(".lesson-tag").textContent;
+    var body = dialog.querySelector("#dialog-body");
+    body.replaceChildren();
+    Array.prototype.forEach.call(more.childNodes, function (node) {
+      body.appendChild(node.cloneNode(true));
+    });
+  }
+
+  function openLesson(lesson) {
+    if (!dialog || !lesson) return;
+    lastFocus = document.activeElement;
+    fillDialog(lesson);
+    if (typeof dialog.showModal === "function") dialog.showModal();
+    else dialog.setAttribute("open", "");
+  }
+
+  lessons.forEach(function (lesson, index) {
+    var button = lesson.querySelector(".lesson-btn");
+    if (!button) return;
+    lesson.querySelector(".lesson-more").setAttribute("aria-hidden", "true");
+    button.addEventListener("click", function () { openLesson(lesson); });
+    button.addEventListener("keydown", function (event) {
+      var next = null;
+      if (event.key === "ArrowDown") next = index + 1;
+      else if (event.key === "ArrowUp") next = index - 1;
+      else if (event.key === "Home") next = 0;
+      else if (event.key === "End") next = lessons.length - 1;
+      else return;
+      if (next < 0 || next >= lessons.length) return;
+      event.preventDefault();
+      lessons[next].querySelector(".lesson-btn").focus();
+    });
+  });
+
+  if (dialog) {
+    dialog.addEventListener("close", function () {
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    });
+    var closeBtn = dialog.querySelector(".dialog-close");
+    if (closeBtn) closeBtn.addEventListener("click", function () { dialog.close(); });
+  }
+
+  var rail = document.querySelectorAll(".rail a");
+  var chapters = Array.prototype.slice.call(document.querySelectorAll(".chapter"));
+  if (chapters.length && "IntersectionObserver" in window) {
+    var chapterWatch = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
-        entry.target.classList.add("is-in");
-        io.unobserve(entry.target);
+        var id = entry.target.id;
+        rail.forEach(function (link) {
+          if (link.getAttribute("href") === "#" + id) link.setAttribute("aria-current", "true");
+          else link.removeAttribute("aria-current");
+        });
       });
-    }, { threshold: 0.14, rootMargin: "0px 0px -8% 0px" });
-    reveal.forEach(function (el) { io.observe(el); });
+    }, { rootMargin: "-40% 0px -45% 0px", threshold: 0.01 });
+    chapters.forEach(function (chapter) { chapterWatch.observe(chapter); });
   }
 
-  var atlas = document.querySelector("[data-atlas]");
-  if (!atlas) return;
-  var courses = Array.prototype.slice.call(atlas.querySelectorAll(".course"));
-  var reader = document.getElementById("reader");
-  var photos = atlas.querySelectorAll(".map-stage img");
-  var captionTitle = document.getElementById("map-title");
-  var captionBlurb = document.getElementById("map-blurb");
-  var pathRow = document.getElementById("semester-path");
-  var pathButtons = pathRow ? Array.prototype.slice.call(pathRow.querySelectorAll("button")) : [];
-  var yearLinks = Array.prototype.slice.call(document.querySelectorAll(".year-jump a"));
-  var booted = false;
-
-  function placeReader(course) {
-    var slot = document.getElementById("reader-slot");
-    var wide = window.matchMedia("(min-width: 1040px)").matches;
-    if (wide && slot) {
-      if (reader.parentElement !== slot) slot.appendChild(reader);
-    } else if (course) {
-      course.insertAdjacentElement("afterend", reader);
+  function runCount(el) {
+    var target = Number(el.getAttribute("data-count"));
+    if (!target || reduce) return;
+    var start = performance.now();
+    var dur = 1100;
+    function frame(now) {
+      var t = Math.min(1, (now - start) / dur);
+      var eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = String(Math.round(target * eased));
+      if (t < 1) requestAnimationFrame(frame);
+      else el.textContent = String(target);
     }
+    requestAnimationFrame(frame);
+  }
+  var counts = document.querySelectorAll("[data-count]");
+  if ("IntersectionObserver" in window) {
+    var countWatch = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        runCount(entry.target);
+        countWatch.unobserve(entry.target);
+      });
+    }, { threshold: 0.6 });
+    counts.forEach(function (el) { countWatch.observe(el); });
   }
 
-  function selectCourse(course, fromUser) {
-    if (!course || !reader) return;
-    courses.forEach(function (item) {
-      var on = item === course;
-      item.classList.toggle("is-selected", on);
-      var button = item.querySelector(".course-btn");
-      if (button) button.setAttribute("aria-pressed", on ? "true" : "false");
+  function enhance() {
+    if (reduce || !window.gsap || !window.ScrollTrigger) return;
+    var gsap = window.gsap;
+    gsap.registerPlugin(window.ScrollTrigger);
+    document.querySelectorAll(".chapter-photo img, .track-panel .bg img").forEach(function (img) {
+      gsap.fromTo(img, { yPercent: -6 }, {
+        yPercent: 6,
+        ease: "none",
+        scrollTrigger: { trigger: img.parentElement, start: "top bottom", end: "bottom top", scrub: true }
+      });
     });
-
-    var source = course.querySelector(".course-source");
-    var button = course.querySelector(".course-btn");
-    var copy = document.createElement("div");
-    copy.className = "reader-copy";
-    var track = document.createElement("p");
-    track.className = "track";
-    track.textContent = button.querySelector(".track").textContent;
-    var title = document.createElement("h3");
-    title.id = "reader-title";
-    title.textContent = button.querySelector(".cname").textContent;
-    copy.appendChild(track);
-    copy.appendChild(title);
-    Array.prototype.forEach.call(source.childNodes, function (node) {
-      copy.appendChild(node.cloneNode(true));
+    gsap.utils.toArray(".reveal").forEach(function (el) {
+      gsap.from(el, {
+        y: 36,
+        opacity: 0,
+        duration: 0.9,
+        ease: "power3.out",
+        scrollTrigger: { trigger: el, start: "top 86%" }
+      });
     });
-    reader.className = "reader " + (course.getAttribute("data-track") || "");
-    reader.replaceChildren(copy);
-    reader.setAttribute("aria-labelledby", "reader-title");
-
-    var year = course.getAttribute("data-year");
-    var sem = course.getAttribute("data-sem");
-    photos.forEach(function (img) {
-      var on = img.getAttribute("data-year") === year;
-      img.classList.toggle("is-on", on);
-      img.setAttribute("aria-hidden", on ? "false" : "true");
-    });
-    document.querySelectorAll(".year").forEach(function (col) {
-      col.classList.toggle("is-current", col.getAttribute("data-year") === year);
-    });
-    var yearCol = document.getElementById("ano-" + year);
-    if (yearCol && captionTitle && captionBlurb) {
-      var heading = yearCol.querySelector("h3");
-      captionTitle.textContent = heading ? heading.textContent.replace(/\s+/g, " ").trim() : "";
-      var blurb = yearCol.querySelector(".year-blurb");
-      captionBlurb.textContent = blurb ? blurb.textContent : "";
-    }
-    if (pathRow) pathRow.style.setProperty("--sem", sem);
-    pathButtons.forEach(function (step) {
-      var here = step.getAttribute("data-sem") === sem;
-      var done = Number(step.getAttribute("data-sem")) < Number(sem);
-      step.classList.toggle("is-here", here);
-      step.classList.toggle("is-done", done);
-      if (here) step.setAttribute("aria-current", "true");
-      else step.removeAttribute("aria-current");
-    });
-    yearLinks.forEach(function (link) {
-      var on = link.getAttribute("href") === "#ano-" + year;
-      if (on) link.setAttribute("aria-current", "true");
-      else link.removeAttribute("aria-current");
-    });
-
-    placeReader(course);
-    if (fromUser) {
-      if (!reader.hasAttribute("aria-live")) reader.setAttribute("aria-live", "polite");
-      if (window.innerWidth < 1040) {
-        reader.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest" });
-      }
-    } else if (!booted) {
-      window.setTimeout(function () { reader.setAttribute("aria-live", "polite"); }, 400);
-    }
-    booted = true;
   }
 
-  courses.forEach(function (course, index) {
-    var button = course.querySelector(".course-btn");
-    if (!button) return;
-    button.addEventListener("click", function () { selectCourse(course, true); });
-    button.addEventListener("keydown", function (event) {
-      var row = index % 6;
-      var next = null;
-      if (event.key === "ArrowRight") next = index + 6;
-      else if (event.key === "ArrowLeft") next = index - 6;
-      else if (event.key === "ArrowDown") next = row < 5 ? index + 1 : null;
-      else if (event.key === "ArrowUp") next = row > 0 ? index - 1 : null;
-      else if (event.key === "Home") next = Math.floor(index / 6) * 6;
-      else if (event.key === "End") next = Math.floor(index / 6) * 6 + 5;
-      else return;
-      if (next === null || next < 0 || next >= courses.length) return;
-      event.preventDefault();
-      var target = courses[next].querySelector(".course-btn");
-      target.focus();
-      selectCourse(courses[next], true);
-    });
-  });
-
-  pathButtons.forEach(function (step, index) {
-    function courseForSemester(sem) {
-      for (var i = 0; i < courses.length; i++) {
-        if (courses[i].getAttribute("data-sem") === sem) return courses[i];
-      }
-      return null;
-    }
-    step.addEventListener("click", function () {
-      var match = courseForSemester(step.getAttribute("data-sem"));
-      if (match) selectCourse(match, true);
-    });
-    step.addEventListener("keydown", function (event) {
-      if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
-      var next = event.key === "ArrowRight" ? index + 1 : index - 1;
-      if (next < 0 || next >= pathButtons.length) return;
-      event.preventDefault();
-      pathButtons[next].focus();
-      var match = courseForSemester(pathButtons[next].getAttribute("data-sem"));
-      if (match) selectCourse(match, true);
-    });
-  });
-
-  yearLinks.forEach(function (link) {
-    link.addEventListener("click", function () {
-      var id = (link.getAttribute("href") || "").slice(1);
-      var col = document.getElementById(id);
-      if (!col) return;
-      var first = col.querySelector(".course");
-      if (first) selectCourse(first, false);
-    });
-  });
-
-  document.querySelectorAll(".course-source").forEach(function (source) {
-    source.setAttribute("aria-hidden", "true");
-  });
-
-  if (courses[0]) selectCourse(courses[0], false);
-  atlas.classList.add("is-ready");
-  window.addEventListener("resize", function () {
-    var current = document.querySelector(".course.is-selected");
-    if (current) placeReader(current);
-  });
+  if (document.readyState === "complete") enhance();
+  else window.addEventListener("load", enhance);
 })();
