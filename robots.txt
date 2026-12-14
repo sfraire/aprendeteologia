@@ -1,0 +1,8 @@
+# Aprende Teología — https://aprendeteologia.com/
+# The HTML pages send noindex until Sergio approves the public launch.
+# This file stays in sync with sitemap.xml and llms.txt.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://aprendeteologia.com/sitemap.xml
