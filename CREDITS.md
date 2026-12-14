@@ -13,4 +13,12 @@ Fotos de [Pexels](https://www.pexels.com/license/). La licencia de Pexels permit
 | `visita.webp` | Bancas de una iglesia vacía | MART PRODUCTION | https://www.pexels.com/photo/wooden-pews-in-a-church-7220117/ |
 | `cierre.webp` | Notas frente a una computadora | Mikhail Nilov | https://www.pexels.com/photo/man-person-desk-laptop-7594420/ |
 
-El retrato `paola.webp` lo proporcionó Paola Fraire. La portada del libro sigue como placeholder.
+El retrato `paola.webp` lo proporcionó Paola Fraire.
+
+## Portada de la escuela
+
+En `assets/home/`, la imagen de Paola en la biblioteca está basada en su retrato. Las escenas de estudio, las imágenes de las clases y los mensajes, las montañas y el fondo del libro son composiciones generadas con IA para la escuela. Son ilustraciones fotográficas. La portada de *Una mujer en quien Dios puede confiar* corresponde a la [edición de Paola Fraire](https://www.amazon.com.mx/dp/B0HHDJHWP6).
+
+## Tipografía
+
+Jost de indestructible type*, versión 3.300, con subconjuntos latinos en formato WOFF2 para los pesos 300, 400 y 500. Se distribuye bajo la [SIL Open Font License 1.1](assets/fonts/OFL.txt).

@@ -1,14 +1,16 @@
-# aprendeteologia.com — borrador
+# Aprende Teología
 
-Sitio estático (HTML/CSS/JS). Abrir `index.html`. Incluye `<meta name="robots" content="noindex">` (quitar al lanzar).
+[Escuela bíblica en línea de la pastora Paola Fraire](https://www.aprendeteologia.com/).
 
-## Placeholders por reemplazar
-1. Tagline del hero (texto provisional).
-2. Plan de estudios: REEMPLAZADO con el plan real de Paola (29 oct 2026).
-3. Inscripción: tarjetas de precios; mailto provisional; enlace YouTube "#" pendiente; $750 MXN confirmado.
-4. Prédicas: 3 espacios de video vacíos; agregar IDs reales de YouTube.
-5. Portada del libro: placeholder tipográfico (Amazon bloqueó la descarga); poner `img/portada.jpg`.
-6. Descripción del libro y bio de Paola: no incluidas.
-Horario y dirección de Hope City tomados de hopecity.mx (29 oct 2026).
-7. Acerca de Paola: foto (img\/paola.jpg) y biografía pendientes.
-8. Beca a un estudiante ($500 MXN al mes): botón apunta a mailto provisional; necesita enlace de pago real (p. ej. suscripción Stripe / Mercado Pago).
+El sitio se publica desde la raíz de la rama `main`. Usa HTML, CSS y JavaScript sin dependencias de compilación. Para revisar la página en tu equipo, ejecuta `python3 -m http.server 8080 --bind 127.0.0.1` desde esta carpeta y abre [la vista local](http://127.0.0.1:8080/).
+
+## Contenido
+
+- En `index.html` están el plan de estudios, las 24 materias, los requisitos, los enlaces de la escuela y los datos estructurados. Al cambiar el programa, actualiza también el bloque JSON-LD y el resumen de `llms.txt`.
+- `main.js` controla la navegación, las pestañas por año, las animaciones y el reproductor. La primera clase se carga desde YouTube cuando el visitante la solicita.
+- Las solicitudes de inscripción, beca y patrocinio abren el correo del visitante. El sitio no procesa pagos ni registra automáticamente a los estudiantes.
+- `styles.css` usa Jost en tres pesos. Consulta [los créditos](CREDITS.md) para conocer las fuentes de las imágenes y la licencia de la tipografía.
+
+## Antes de publicar
+
+Revisa los anchos de teléfono, tableta y escritorio, la navegación por teclado, la preferencia de movimiento reducido y los enlaces directos a cada año. Comprueba que los cambios de imágenes también estén reflejados en las variantes de tamaño, las precargas y la vista previa social. Después de publicar, verifica que la portada y los archivos públicos coincidan con la revisión de `main`.
