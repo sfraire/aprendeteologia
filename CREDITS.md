@@ -13,4 +13,13 @@ Fotos de [Pexels](https://www.pexels.com/license/). La licencia de Pexels permit
 | `visita.webp` | Bancas de una iglesia vacía | MART PRODUCTION | https://www.pexels.com/photo/wooden-pews-in-a-church-7220117/ |
 | `cierre.webp` | Notas frente a una computadora | Mikhail Nilov | https://www.pexels.com/photo/man-person-desk-laptop-7594420/ |
 
-El retrato `paola.webp` lo proporcionó Paola Fraire. La portada del libro sigue como placeholder.
+El retrato `paola.webp` lo proporcionó Paola Fraire. No hay fotografía de la portada: en la página el libro se presenta solo con tipografía, sin una portada inventada.
+
+## Tipografía
+
+Fuentes autoalojadas, licencia SIL Open Font License 1.1. El texto de la licencia está en `assets/fonts/`.
+
+| Familia | Archivo | Copyright |
+| --- | --- | --- |
+| Fraunces | `fraunces-roman.woff2`, `fraunces-italic.woff2` | Copyright 2018 The Fraunces Project Authors |
+| Outfit | `outfit.woff2` | Copyright 2021 The Outfit Project Authors |
