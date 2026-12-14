@@ -147,14 +147,30 @@ h4 { font-size: 1rem; font-weight: 600; margin: 0 0 .75rem; }
 }
 .nav-cta:hover { background: #143528; }
 
-.hero { padding: 3.5rem 0 3rem; }
+.hero { padding: 2.4rem 0 2.6rem; }
+.hero-grid { display: grid; gap: 1.25rem; }
+.hero-photo { margin: 0; border-radius: 12px; overflow: hidden; background: var(--soft); }
+.hero-photo img { display: block; width: 100%; height: 210px; object-fit: cover; object-position: 50% 72%; }
 .lead { font-size: 1.125rem; line-height: 1.55; max-width: 40rem; margin-bottom: 1.5rem; }
 .ctas { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
 .verse { color: var(--muted); font-size: .98rem; max-width: 36rem; margin: 1.15rem 0 0; }
 .verse span { display: block; font-size: .8rem; margin-top: .15rem; }
 .by { margin: .85rem 0 0; color: var(--muted); font-size: .95rem; }
-.hero-facts { list-style: none; margin: 2rem 0 0; padding: 0; border-top: 1px solid var(--line); }
+.hero-facts { list-style: none; margin: 1.5rem 0 0; padding: 0; border-top: 1px solid var(--line); }
 .hero-facts li { padding: .7rem 0; border-bottom: 1px solid var(--line); color: var(--muted); }
+.photo-band, .visit-photo, .end-photo { margin: 0; }
+.photo-band { margin-bottom: 1.35rem; border-radius: 12px; overflow: hidden; background: var(--soft); }
+.photo-band img { display: block; width: 100%; height: 200px; object-fit: cover; object-position: center 62%; }
+.year-head { display: grid; gap: .85rem; margin-bottom: .35rem; }
+.year-head img { display: block; width: 100%; height: 132px; object-fit: cover; border-radius: 10px; background: var(--soft); }
+.year-head img.pos-books { object-position: 22% 50%; }
+.year-head p { color: var(--muted); max-width: 40rem; margin: 0; }
+.visit-photo, .end-photo { border-radius: 12px; overflow: hidden; background: var(--soft); }
+.visit-photo img, .end-photo img { display: block; width: 100%; height: 200px; object-fit: cover; }
+.visit-photo img { object-position: center 40%; }
+.end-photo img { object-position: center 30%; }
+.end-grid { display: grid; gap: 1.25rem; }
+.visit-row .btn { margin-top: 1rem; }
 
 .btn {
   display: inline-flex;
@@ -269,7 +285,6 @@ section, #beca { scroll-margin-top: 80px; }
 
 .year { scroll-margin-top: 128px; }
 .year + .year { margin-top: 2.75rem; padding-top: 2rem; border-top: 1px solid var(--line-strong); }
-.year > p { color: var(--muted); max-width: 40rem; margin-bottom: 1.25rem; }
 .sem + .sem { margin-top: 1.6rem; }
 .sem h4 { display: flex; align-items: center; gap: .55rem; }
 .now {
@@ -410,15 +425,28 @@ section, #beca { scroll-margin-top: 80px; }
 @media (max-width: 720px) {
   .section { padding: 3rem 0; }
   .compact { padding: 2.25rem 0; }
-  .hero { padding: 2.4rem 0 2.2rem; }
+  .hero { padding: 1.35rem 0 2rem; }
+  .hero-photo { order: -1; }
   .ctas .btn, .inline-cta .btn, .price-card .btn, .leaders .btn, .sponsor .btn, .end-cta .btn { width: 100%; }
   .inline-cta { align-items: stretch; }
   .photo-slot { max-width: none; width: min(200px, 60%); }
 }
 
 @media (min-width: 800px) {
-  .hero-grid { display: grid; grid-template-columns: minmax(0, 40rem) minmax(15rem, 20rem); justify-content: space-between; align-items: end; gap: 3rem; }
-  .hero-facts { margin: 0; }
+  .hero { padding: 3.25rem 0 2.75rem; }
+  .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(280px, .92fr); align-items: stretch; gap: 3rem; }
+  .hero-photo { display: flex; }
+  .hero-photo img { flex: 1; width: 100%; height: 100%; min-height: 460px; object-fit: cover; }
+  .hero-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1.75rem; }
+  .hero-facts li { border-bottom: 0; padding: .85rem 0 0; }
+  .photo-band img { height: 340px; }
+  .year-head { grid-template-columns: 220px 1fr; align-items: center; gap: 1.15rem; }
+  .year-head img { height: 140px; }
+  .visit-row { align-items: center; }
+  .visit-photo { width: 220px; flex: none; }
+  .visit-photo img { height: 280px; }
+  .end-grid { grid-template-columns: 240px minmax(0, 1fr); align-items: center; gap: 2.5rem; }
+  .end-photo img { height: 300px; }
   .outcomes { grid-template-columns: 1fr 1fr; }
   .stats { grid-template-columns: repeat(4, 1fr); }
   .tracks, .notes { grid-template-columns: repeat(3, 1fr); }
