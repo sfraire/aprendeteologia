@@ -334,6 +334,29 @@ details[open] > summary .plus::after { opacity: 0; }
   background: linear-gradient(90deg, rgb(10 7 5 / .18), rgb(10 7 5 / .12) 29%, transparent 52%);
   mask-image: linear-gradient(black 75%, transparent 94%);
 }
+.hero-signature {
+  position: absolute;
+  top: 65.5%;
+  left: 32.2%;
+  width: 13.5%;
+  height: auto;
+  filter: brightness(0) invert(1);
+  pointer-events: none;
+}
+
+.hero::after {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 2.8%;
+  background: var(--white);
+  clip-path: polygon(0 55%, 6% 30%, 11% 29%, 17% 58%, 23% 80%, 29% 75%, 37% 40%, 46% 25%,
+    54% 23%, 62% 44%, 72% 76%, 82% 85%, 92% 53%, 100% 15%, 100% 100%, 0 100%);
+  pointer-events: none;
+  content: "";
+}
+
 .hero-layout { display: flex; align-items: flex-start; width: 88.125%; }
 .hero-copy { padding-block: clamp(124px, 11.1vw, 165px) 8rem; }
 .hero .eyebrow { margin-bottom: 1.45rem; color: var(--white); }
@@ -880,7 +903,6 @@ details[open] > summary .plus::after { opacity: 0; }
 }
 
 @media (760px < width <= 1210px) {
-  .hero-photo img { object-position: 12% bottom; }
   .hero-copy { padding-top: clamp(104px, 11vw, 128px); padding-bottom: 90px; }
   .hero .eyebrow { margin-bottom: 1.15rem; }
   .hero-intro { max-width: min(37vw, 23rem); margin-top: 1.7rem; }
@@ -888,6 +910,7 @@ details[open] > summary .plus::after { opacity: 0; }
 }
 
 @media (760px < width <= 1000px) {
+  .hero-signature { top: auto; bottom: 9%; left: 9%; width: clamp(100px, 12vw, 120px); }
   .nav-left, .nav-right { gap: 14px; }
   .nav-link { font-size: .82rem; }
   .brand { letter-spacing: .13rem; }
@@ -1109,9 +1132,15 @@ details[open] > summary .plus::after { opacity: 0; }
   .back-top { right: 14px; bottom: 30px; }
 }
 
+@media (max-width: 520px) {
+  .hero-photo::before, .hero-photo::after, .hero::after { content: none; }
+  .hero-signature { display: none; }
+}
+
 @media (520px < width <= 760px) {
   .hero { min-height: clamp(450px, 64.5vw, 490px); }
-  .hero-photo img { object-position: center bottom; }
+  .hero-signature { top: 64.5%; left: 14.5%; width: clamp(112px, 19vw, 140px); }
+  .hero-photo img { object-position: 60% bottom; }
   .hero-photo::after { background: linear-gradient(90deg, rgb(10 7 5 / .5), rgb(10 7 5 / .48) 49%, transparent 71%); }
   .hero-layout { align-items: stretch; justify-content: flex-start; width: 88.125%; text-align: left; }
   .hero-copy {
