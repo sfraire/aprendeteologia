@@ -150,7 +150,7 @@ h4 { font-size: 1rem; font-weight: 600; margin: 0 0 .75rem; }
 .hero { padding: 2.4rem 0 2.6rem; }
 .hero-grid { display: grid; gap: 1.25rem; }
 .hero-photo { margin: 0; border-radius: 12px; overflow: hidden; background: var(--soft); }
-.hero-photo img { display: block; width: 100%; height: 210px; object-fit: cover; object-position: 50% 72%; }
+.hero-photo img { display: block; width: 100%; height: 210px; object-fit: cover; object-position: 62% 42%; }
 .lead { font-size: 1.125rem; line-height: 1.55; max-width: 40rem; margin-bottom: 1.5rem; }
 .ctas { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
 .verse { color: var(--muted); font-size: .98rem; max-width: 36rem; margin: 1.15rem 0 0; }

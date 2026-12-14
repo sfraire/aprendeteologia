@@ -4,7 +4,7 @@ Fotos de [Pexels](https://www.pexels.com/license/). La licencia de Pexels permit
 
 | Archivo | Motivo | Fotógrafo | Origen |
 | --- | --- | --- | --- |
-| `hero.webp` | Biblia abierta bajo una lámpara | Calil Encarnación | https://www.pexels.com/photo/open-bible-on-desk-illuminated-by-lamp-light-34923397/ |
+| `hero.webp` | Biblia abierta en español (Génesis) | Luis Quintero | https://www.pexels.com/photo/photo-of-person-holding-a-bible-2294873/ |
 | `formato.webp` | Persona estudiando junto a una ventana | Ksenia Chernaya | https://www.pexels.com/photo/back-view-of-a-person-sitting-on-black-chair-while-doing-her-homework-on-the-table-7694985/ |
 | `ano-1.webp` | Libros abiertos al sol | Madison Inouye | https://www.pexels.com/photo/stack-of-opened-books-on-wooden-table-192928/ |
 | `ano-2.webp` | Grupo pequeño con una Biblia | Tima Miroshnichenko | https://www.pexels.com/photo/a-people-doing-bible-study-6860826/ |
