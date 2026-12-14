@@ -377,19 +377,17 @@ section, #beca { scroll-margin-top: 80px; }
 .sponsor-line { font-size: 1.05rem; }
 
 .about-grid, .book-grid { display: grid; gap: 1.25rem; align-items: center; }
-.photo-slot {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: .25rem;
-  text-align: center;
-  color: var(--muted);
-  background: var(--soft);
-  border: 1px dashed #c5c5be;
-  border-radius: 10px;
+.about-photo {
+  display: block;
+  width: 220px;
+  height: 220px;
+  margin-inline: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 22px rgba(28, 28, 26, 0.1));
 }
-.photo-slot { aspect-ratio: 4 / 5; max-width: 200px; padding: 1rem; }
+.about-copy { max-width: 66ch; }
+.about-copy p { margin: 0 0 1rem; }
+.about-copy p:last-child { margin-bottom: 0; }
 .videos { display: flex; justify-content: center; }
 .videos iframe {
   width: 100%;
@@ -435,7 +433,6 @@ section, #beca { scroll-margin-top: 80px; }
   .hero-photo { order: -1; }
   .ctas .btn, .inline-cta .btn, .price-card .btn, .leaders .btn, .sponsor .btn, .end-cta .btn { width: 100%; }
   .inline-cta { align-items: stretch; }
-  .photo-slot { max-width: none; width: min(200px, 60%); }
 }
 
 @media (min-width: 800px) {
@@ -459,7 +456,8 @@ section, #beca { scroll-margin-top: 80px; }
   .notes { grid-template-columns: 1fr 1fr; gap: 2rem; }
   .course-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .pricing, .extra-offers { grid-template-columns: 1fr 1fr; align-items: start; }
-  .about-grid { grid-template-columns: 180px 1fr; gap: 2rem; }
+  .about-grid { grid-template-columns: 300px minmax(0, 66ch); gap: 2.5rem; align-items: start; justify-content: start; }
+  .about-photo { width: 300px; height: 300px; margin-inline: 0; }
   .book-grid { grid-template-columns: 160px 1fr; gap: 2rem; }
 }
 
