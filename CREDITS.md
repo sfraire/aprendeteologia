@@ -13,4 +13,4 @@ Fotos de [Pexels](https://www.pexels.com/license/). La licencia de Pexels permit
 | `visita.webp` | Bancas de una iglesia vacía | MART PRODUCTION | https://www.pexels.com/photo/wooden-pews-in-a-church-7220117/ |
 | `cierre.webp` | Notas frente a una computadora | Mikhail Nilov | https://www.pexels.com/photo/man-person-desk-laptop-7594420/ |
 
-La foto de Paola y la portada del libro siguen como placeholders. No son estas fotografías.
+El retrato `paola.webp` lo proporcionó Paola Fraire. La portada del libro sigue como placeholder.
