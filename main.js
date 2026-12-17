@@ -22,7 +22,7 @@
   mobile.addEventListener("change", () => setMenu(false));
 
   document.addEventListener("keydown", (event) => {
-    if (event.key !== "Escape" || document.querySelector(".video-dialog[open]")) return;
+    if (event.key !== "Escape" || document.querySelector("dialog[open]")) return;
     if (siteNav.classList.contains("is-open")) {
       setMenu(false, true);
     } else if (programMenu.open) {
@@ -191,6 +191,93 @@
       frame.replaceChildren();
       opener?.focus({ preventScroll: true });
     });
+  }
+
+  // One URL per class. Unlisted classes use default. Add a class name here to give it its own form.
+  const REGISTRATION_FORMS = {
+    default: "https://app.simplifiedpractice.com/lead-forms/eyJ0ZW5hbnRJZCI6MSwiZm9ybUlkIjo3LCJwdWJsaWNLZXkiOiIxMmE5MTBmMi04NDUxLTRlMDktOGFjMC0yMzRkODFmZDYxMTIifQ~pp6DP4Vx05QnJDtntTe6Q3CYT-Vf2trTIdYND_4Wodo",
+    "Hermenéutica": "https://app.simplifiedpractice.com/lead-forms/eyJ0ZW5hbnRJZCI6MSwiZm9ybUlkIjo3LCJwdWJsaWNLZXkiOiIxMmE5MTBmMi04NDUxLTRlMDktOGFjMC0yMzRkODFmZDYxMTIifQ~pp6DP4Vx05QnJDtntTe6Q3CYT-Vf2trTIdYND_4Wodo",
+  };
+
+  const classPicker = document.getElementById("clases");
+  const classOpener = document.querySelector('.enroll-card a[href="#clases"]');
+  const registrationFrame = classPicker?.querySelector(".class-form iframe");
+  const registrationLabel = document.getElementById("class-form-label");
+
+  function registrationForm(className) {
+    return REGISTRATION_FORMS[className] || REGISTRATION_FORMS.default;
+  }
+
+  function showClassList() {
+    classPicker.classList.remove("is-form");
+    classPicker.setAttribute("aria-labelledby", "clases-title");
+    registrationLabel.textContent = "";
+    registrationFrame.removeAttribute("src");
+  }
+
+  function showRegistrationForm(className) {
+    const url = registrationForm(className);
+    registrationLabel.textContent = className;
+    registrationFrame.title = `Formulario de inscripción: ${className}`;
+    if (registrationFrame.getAttribute("src") !== url) registrationFrame.src = url;
+    classPicker.classList.add("is-form");
+    classPicker.setAttribute("aria-labelledby", "class-form-label");
+    classPicker.querySelector(".class-form-back").focus();
+  }
+
+  window.addEventListener("message", (event) => {
+    if (!registrationFrame || event.source !== registrationFrame.contentWindow) return;
+    if (event.origin !== "https://app.simplifiedpractice.com") return;
+    const data = event.data;
+    if (!data || data.type !== "sp-lead-form-resize" || typeof data.height !== "number") return;
+    if (data.height >= 400 && data.height <= 1600) {
+      registrationFrame.style.height = `${Math.ceil(data.height)}px`;
+    }
+  });
+
+  if (classPicker && classOpener && registrationFrame && typeof classPicker.showModal === "function") {
+    registrationFrame.removeAttribute("src");
+
+    function openClassPicker() {
+      if (siteNav.classList.contains("is-open")) setMenu(false);
+      if (!classPicker.open) classPicker.showModal();
+      if (!classPicker.classList.contains("is-form")) {
+        classPicker.querySelector(".class-picker-dismiss button").focus();
+      }
+    }
+
+    classOpener.addEventListener("click", (event) => {
+      if (!isPlainActivation(event)) return;
+      event.preventDefault();
+      showClassList();
+      openClassPicker();
+    });
+
+    classPicker.addEventListener("click", (event) => {
+      const choice = event.target.closest("[data-class]");
+      if (choice && isPlainActivation(event)) {
+        event.preventDefault();
+        if (!classPicker.open) openClassPicker();
+        showRegistrationForm(choice.dataset.class);
+        return;
+      }
+      if (event.target.closest(".class-form-back") && isPlainActivation(event)) {
+        event.preventDefault();
+        showClassList();
+        if (window.location.hash === "#inscripcion-form") history.replaceState(null, "", "#clases");
+        classPicker.querySelector(".class-picker-dismiss button").focus();
+      }
+    });
+
+    classPicker.addEventListener("close", () => {
+      showClassList();
+      if (window.location.hash === "#clases" || window.location.hash === "#inscripcion-form") {
+        history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
+      }
+      classOpener.focus({ preventScroll: true });
+    });
+
+    if (window.location.hash === "#clases") openClassPicker();
   }
 
   const steps = Array.from(document.querySelectorAll(".journey-steps li"));

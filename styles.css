@@ -884,6 +884,141 @@ details[open] > summary .plus::after { opacity: 0; }
 .video-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
 .video-dialog .btn { margin-top: .5rem; }
 
+.class-picker {
+  width: min(720px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  color: var(--ink);
+  background: var(--white);
+}
+
+.class-picker.is-form,
+.class-picker:has(#inscripcion-form:target) {
+  width: min(480px, calc(100% - 32px));
+}
+
+.class-picker[open],
+.class-picker:target:not([open]),
+.class-picker:has(#inscripcion-form:target):not([open]) {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.class-picker:target:not([open]),
+.class-picker:has(#inscripcion-form:target):not([open]) {
+  position: fixed;
+  z-index: 40;
+  inset: 16px;
+  margin: auto;
+}
+
+.class-picker::backdrop { background: rgb(4 15 30 / .82); }
+body:has(.class-picker:target:not([open])) { overflow: hidden; }
+body:has(.class-picker:target:not([open]))::before {
+  content: "";
+  position: fixed;
+  z-index: 39;
+  inset: 0;
+  background: rgb(4 15 30 / .82);
+}
+
+.class-picker-bar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 20px 24px 8px;
+}
+
+.class-picker-bar h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+.class-picker-bar p + p { margin-top: .35rem; color: var(--ink); }
+.class-picker-dismiss button,
+.class-picker-fallback {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--pearl);
+  color: var(--ink);
+  font-size: 1.8rem;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.class-picker-dismiss button:hover,
+.class-picker-fallback:hover { background: #e5edf7; }
+.class-picker[open] .class-picker-fallback,
+.class-picker:not([open]) .class-picker-dismiss { display: none; }
+.class-picker-body { min-height: 0; overflow: auto; padding: 8px 24px 24px; }
+.class-year { margin-top: 1.35rem; }
+.class-year h3 { margin-bottom: .15rem; }
+.class-list { list-style: none; margin: 0; padding: 0; }
+.class-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .85rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+.class-list li span { font-size: 1.0625rem; font-weight: 500; }
+.class-list .btn { flex: none; min-height: 44px; padding-inline: 1rem; }
+.class-form,
+.class-form-back,
+.class-form-label { display: none; }
+.class-form-back {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--blue);
+  font: inherit;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+.class-form-label { margin: 0; color: var(--muted); font-size: .95rem; }
+.class-picker.is-form .class-picker-intro,
+.class-picker:has(#inscripcion-form:target) .class-picker-intro,
+.class-picker.is-form .class-picker-body,
+.class-picker:has(#inscripcion-form:target) .class-picker-body { display: none; }
+.class-picker.is-form .class-form,
+.class-picker:has(#inscripcion-form:target) .class-form,
+.class-picker.is-form .class-form-back,
+.class-picker:has(#inscripcion-form:target) .class-form-back,
+.class-picker.is-form .class-form-label,
+.class-picker:has(#inscripcion-form:target) .class-form-label { display: block; }
+.class-picker.is-form .class-picker-bar,
+.class-picker:has(#inscripcion-form:target) .class-picker-bar {
+  align-items: center;
+  padding: 8px 12px;
+}
+.class-form iframe {
+  display: block;
+  width: 100%;
+  /* Form card ends at 720px in a 480px-wide embed, plus its shadow. */
+  height: 750px;
+  border: 0;
+  background: transparent;
+}
+
+@media (max-width: 760px) {
+  .class-picker-bar, .class-picker-body { padding-inline: 16px; }
+  .class-picker.is-form .class-picker-bar,
+  .class-picker:has(#inscripcion-form:target) .class-picker-bar { padding-inline: 12px; }
+  .class-list li { align-items: stretch; flex-direction: column; gap: .65rem; }
+  .class-list .btn { width: 100%; }
+  /* At a phone width the form card ends at 742px. */
+  .class-form iframe { height: 760px; }
+}
+
 .is-entering { animation: enter var(--entrance) var(--ease) both; }
 .lesson-copy.is-entering { --entrance: 340ms; --rise: 10px; --start-opacity: .85; }
 .journey-intro.is-entering { --rise: 12px; --start-opacity: .78; }
