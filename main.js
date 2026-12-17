@@ -22,7 +22,7 @@
   mobile.addEventListener("change", () => setMenu(false));
 
   document.addEventListener("keydown", (event) => {
-    if (event.key !== "Escape" || document.querySelector(".video-dialog[open]")) return;
+    if (event.key !== "Escape" || document.querySelector("dialog[open]")) return;
     if (siteNav.classList.contains("is-open")) {
       setMenu(false, true);
     } else if (programMenu.open) {
@@ -191,6 +191,35 @@
       frame.replaceChildren();
       opener?.focus({ preventScroll: true });
     });
+  }
+
+  // Swap this line when the registration form exists. The class name is the only argument.
+  const REGISTRATION_URL = (className) => `mailto:contacto@aprendeteologia.com?subject=${encodeURIComponent(`Inscripción: ${className}`)}`;
+  for (const link of document.querySelectorAll("[data-class]")) {
+    link.href = REGISTRATION_URL(link.dataset.class);
+  }
+
+  const classPicker = document.getElementById("clases");
+  const classOpener = document.querySelector('.enroll-card a[href="#clases"]');
+  if (classPicker && classOpener && typeof classPicker.showModal === "function") {
+    function openClassPicker() {
+      if (siteNav.classList.contains("is-open")) setMenu(false);
+      classPicker.showModal();
+      classPicker.querySelector(".class-picker-dismiss button").focus();
+    }
+
+    classOpener.addEventListener("click", (event) => {
+      if (!isPlainActivation(event)) return;
+      event.preventDefault();
+      openClassPicker();
+    });
+
+    classPicker.addEventListener("close", () => {
+      if (window.location.hash === "#clases") history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
+      classOpener.focus({ preventScroll: true });
+    });
+
+    if (window.location.hash === "#clases") openClassPicker();
   }
 
   const steps = Array.from(document.querySelectorAll(".journey-steps li"));
